@@ -183,11 +183,6 @@ This project is built for academic/demonstration civic-tech purposes showcasing 
 - **Name:** Shrey Pitroda
 - **GitHub:** [@shreypitroda18-tech](https://github.com/shreypitroda18-tech)
 
-**Original Project Credit**
-
-- **Original Creator:** Kirtan Ladani
-- **GitHub:** [@ladanikirtan10-cyber](https://github.com/ladanikirtan10-cyber)
-
 ## 🛠️ Technology Stack
 
 - **Frontend:** React, TypeScript, Vite
