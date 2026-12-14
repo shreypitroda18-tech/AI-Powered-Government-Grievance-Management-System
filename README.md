@@ -173,3 +173,36 @@ npm run preview
 ## License
 
 This project is built for academic/demonstration civic-tech purposes showcasing smart municipal grievance management.
+
+---
+
+## 👨‍💻 Author & Project Credits
+
+**Project Maintainer**
+
+- **Name:** Shrey Pitroda
+- **GitHub:** [@shreypitroda18-tech](https://github.com/shreypitroda18-tech)
+
+**Original Project Credit**
+
+- **Original Creator:** Kirtan Ladani
+- **GitHub:** [@ladanikirtan10-cyber](https://github.com/ladanikirtan10-cyber)
+
+## 🛠️ Technology Stack
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Node.js, Express.js
+- **Styling:** Tailwind CSS
+- **Data Storage:** JSON-based storage
+
+## 📌 Repository
+
+**GitHub:** [AI-Powered Government Grievance Management System](https://github.com/shreypitroda18-tech/AI-Powered-Government-Grievance-Management-System)
+
+## 🙏 Acknowledgements
+
+Thanks to the original project creator and everyone whose contributions, ideas, and tools helped make this project possible.
+
+---
+
+*Maintained by Shrey Pitroda.*
